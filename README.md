@@ -3,7 +3,7 @@
 A hardware + software system that detects Parkinson's disease indicators by analyzing hand tremor data from a wrist-worn accelerometer. An Arduino collects 10 seconds of XYZ motion data, a 1D CNN classifies it per-second, and a real-time GUI displays live probability readings and a final movement graph.
 
 <img width="1192" height="690" alt="Screenshot 2025-11-23 at 5 20 39 PM" src="https://github.com/user-attachments/assets/e142cba7-274d-43bc-bd6f-050c75ac20f1" />
-<img width="1192" height="690" alt="Screenshot 2025-11-23 at 5 20 39 PM" src="https://github.com/user-attachments/assets/93e64cc4-fc35-4f65-8ccc-c20cdf7cdc8d" />
+<img width="425" height="406" alt="Screenshot 2025-11-23 at 5 29 16 PM" src="https://github.com/user-attachments/assets/5f8eabb0-5b0c-41f2-84a6-7ec244902994" />
 <img width="798" height="546" alt="Screenshot 2025-12-27 at 9 06 44 AM" src="https://github.com/user-attachments/assets/cf75e57c-04e4-4bba-8781-dd490df98f3f" />
 
 ## How It Works
